@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-11T11:03:05Z",
+  "generatedAt": "2026-11-28T20:33:44Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -255,7 +255,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.24",
+      "latest": "0.2.25",
       "versions": [
         {
           "version": "0.1.0",
@@ -441,6 +441,20 @@
             "input_gate",
             "train_integrator_skip"
           ]
+        },
+        {
+          "version": "0.2.25",
+          "path": "packs/ai-governance/ai-governance-0.2.25.nebpack",
+          "sha256": "1aed6e096e00445563513743d846741c2f29d88a6989ccb0e5c4644b703d9459",
+          "size": 101267,
+          "minEngine": "5.45.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "command_scope",
+            "content_trigger",
+            "input_gate",
+            "train_integrator_skip"
+          ]
         }
       ]
     },
@@ -449,7 +463,7 @@
       "sku": "aws-cloud",
       "description": "AWS cloud guardrails: IAM, encryption, storage, secrets, and cost.",
       "availability": "free",
-      "latest": "0.2.9",
+      "latest": "0.2.10",
       "versions": [
         {
           "version": "0.1.0",
@@ -516,6 +530,12 @@
           "path": "packs/aws-cloud/aws-cloud-0.2.9.nebpack",
           "sha256": "e7fc525a571a19b40f7eaddbc7ae421b22de2c8bfb00d690e48b28a341ec5905",
           "size": 43123
+        },
+        {
+          "version": "0.2.10",
+          "path": "packs/aws-cloud/aws-cloud-0.2.10.nebpack",
+          "sha256": "eeb0d28bf0a1f8aeabddf18cc70f114b530d2b104fc4e18402a821d941f0bbb8",
+          "size": 43436
         }
       ]
     },
@@ -728,7 +748,7 @@
       "sku": "compliance-frameworks",
       "description": "Compliance frameworks: SOC2, NIST, and logging/audit mappings.",
       "availability": "paid-base",
-      "latest": "0.2.8",
+      "latest": "0.2.9",
       "versions": [
         {
           "version": "0.1.0",
@@ -789,6 +809,12 @@
           "path": "packs/compliance-frameworks/compliance-frameworks-0.2.8.nebpack",
           "sha256": "4b52357f49ff7f043b99d126f9263c268e14b99b8e838dcb115e7c27ad35be4b",
           "size": 21577
+        },
+        {
+          "version": "0.2.9",
+          "path": "packs/compliance-frameworks/compliance-frameworks-0.2.9.nebpack",
+          "sha256": "2f73b0a09c081a7ee3ee5c4c41a854ed2d400cd88cfe4f81443565b55df92dce",
+          "size": 21563
         }
       ]
     },
@@ -1157,7 +1183,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.29",
+      "latest": "0.3.30",
       "versions": [
         {
           "version": "0.1.0",
@@ -1384,6 +1410,18 @@
           "path": "packs/git-workflow/git-workflow-0.3.29.nebpack",
           "sha256": "ba17d95e8571d177e63d099084f05cffa21e63e2b9710b0034b2fc87874dbd02",
           "size": 91871,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.30",
+          "path": "packs/git-workflow/git-workflow-0.3.30.nebpack",
+          "sha256": "4f965c7a11cfa38db38a2f9027baeba5ce6de9472c8d1195e7b2d2b75c5c056e",
+          "size": 92778,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
@@ -2034,7 +2072,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.1.9",
+      "latest": "1.2.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -2071,6 +2109,16 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.1.9.nebpack",
           "sha256": "99a0257aa1ef4b4e24bece483485c264f147e2e47de9a880e098ae4c3e1fa6d4",
           "size": 45813
+        },
+        {
+          "version": "1.2.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.2.0.nebpack",
+          "sha256": "1dae0e7d69322e25ed7f11d651479e955dcda5fc7b6fe57dc79e1d629d99ecf2",
+          "size": 62893,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
         }
       ]
     },
