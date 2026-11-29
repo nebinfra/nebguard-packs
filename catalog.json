@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T05:27:59Z",
+  "generatedAt": "2026-11-29T14:10:46Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -255,7 +255,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.27",
+      "latest": "0.2.28",
       "versions": [
         {
           "version": "0.1.0",
@@ -475,6 +475,20 @@
           "path": "packs/ai-governance/ai-governance-0.2.27.nebpack",
           "sha256": "2e68511f573e8f07af2cfba96998329f691845f1ce31089f8190ad14114836b5",
           "size": 103637,
+          "minEngine": "5.45.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "command_scope",
+            "content_trigger",
+            "input_gate",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.28",
+          "path": "packs/ai-governance/ai-governance-0.2.28.nebpack",
+          "sha256": "ac84164f831cf0e38d928a95e9cda42a2a8054fbb008b65e2b3e512e8a5eb06f",
+          "size": 103884,
           "minEngine": "5.45.0",
           "engineIds": [
             "agent_launch_prompt",
@@ -2100,7 +2114,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.3.0",
+      "latest": "1.4.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -2153,6 +2167,16 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.3.0.nebpack",
           "sha256": "c2434c387d0b302c2a55bb1dc537cd2b06f087abb56b0c8264c058d45c032ffd",
           "size": 67875,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
+        },
+        {
+          "version": "1.4.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.4.0.nebpack",
+          "sha256": "411f63f011a2cf71fbbc6b79ba2ff52b015eb106fe068a9c24774afaca7015c5",
+          "size": 71386,
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope"
