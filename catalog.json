@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:06:45Z",
+  "generatedAt": "2026-12-01T01:27:16Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1225,7 +1225,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.30",
+      "latest": "0.3.31",
       "versions": [
         {
           "version": "0.1.0",
@@ -1470,6 +1470,18 @@
             "merge_train_protection",
             "train_integrator_skip"
           ]
+        },
+        {
+          "version": "0.3.31",
+          "path": "packs/git-workflow/git-workflow-0.3.31.nebpack",
+          "sha256": "ad21c1fdac942ac83a004db06c51a15eeba24ee4700d9bed3239c781d103c2e7",
+          "size": 93115,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
         }
       ]
     },
@@ -1478,7 +1490,7 @@
       "sku": "gitops-argocd",
       "description": "GitOps and ArgoCD delivery safety: declarative enforcement and sync-lifecycle guards.",
       "availability": "free",
-      "latest": "0.2.12",
+      "latest": "0.2.13",
       "versions": [
         {
           "version": "0.1.0",
@@ -1577,6 +1589,17 @@
           "path": "packs/gitops-argocd/gitops-argocd-0.2.12.nebpack",
           "sha256": "efcc5268cb59e4deddad44c852d3faf07930ae0a1be47a75ac40aaddffdf5819",
           "size": 35220,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.13",
+          "path": "packs/gitops-argocd/gitops-argocd-0.2.13.nebpack",
+          "sha256": "75f014c68f9f7d79bd0ab98d52f9d9f400ef3ac6974c8b7f5c2b920b8ac6490c",
+          "size": 35350,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
