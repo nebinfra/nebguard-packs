@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T13:43:35Z",
+  "generatedAt": "2026-12-03T14:20:41Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2298,7 +2298,7 @@
       "sku": "runtime-protection",
       "description": "Runtime protection: agent-context guards against local configuration and credential introspection, environment and process disclosure, credential exfiltration, and high-risk fetched commands.",
       "availability": "paid-base",
-      "latest": "0.2.6",
+      "latest": "0.2.7",
       "versions": [
         {
           "version": "0.2.0",
@@ -2349,6 +2349,12 @@
           "engineIds": [
             "command_scope"
           ]
+        },
+        {
+          "version": "0.2.7",
+          "path": "packs/runtime-protection/runtime-protection-0.2.7.nebpack",
+          "sha256": "b7cb4dec37413f174713cd55329680af03500814cc97f921a60462c1c7e95c45",
+          "size": 20910
         }
       ]
     },
@@ -2357,7 +2363,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.11",
+      "latest": "0.2.12",
       "versions": [
         {
           "version": "0.1.0",
@@ -2441,6 +2447,18 @@
           "size": 51890,
           "minEngine": "5.40.0",
           "engineIds": [
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.12",
+          "path": "packs/secrets-management/secrets-management-0.2.12.nebpack",
+          "sha256": "22bb18cfe762cefc301ceda6af2b09d85515ec3bce16c74c41a590594cbb386c",
+          "size": 54821,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope",
             "list_skip",
             "response_skip_match_if"
           ]
