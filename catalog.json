@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:31:39Z",
+  "generatedAt": "2026-12-03T13:43:35Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2298,7 +2298,7 @@
       "sku": "runtime-protection",
       "description": "Runtime protection: agent-context guards against local configuration and credential introspection, environment and process disclosure, credential exfiltration, and high-risk fetched commands.",
       "availability": "paid-base",
-      "latest": "0.2.5",
+      "latest": "0.2.6",
       "versions": [
         {
           "version": "0.2.0",
@@ -2335,6 +2335,16 @@
           "path": "packs/runtime-protection/runtime-protection-0.2.5.nebpack",
           "sha256": "b3dbf262177424c982dfa2174e08cdaec457d603953d9fbad2064de4285e7e58",
           "size": 28644,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
+        },
+        {
+          "version": "0.2.6",
+          "path": "packs/runtime-protection/runtime-protection-0.2.6.nebpack",
+          "sha256": "96b51dd0ab06feaeec218c824b1d5920ab71c6be73eb01a99cac608bb210cf5d",
+          "size": 23718,
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope"
