@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:38:33Z",
+  "generatedAt": "2026-12-06T20:30:20Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -64,7 +64,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.27",
+      "latest": "0.2.28",
       "versions": [
         {
           "version": "0.1.0",
@@ -266,6 +266,19 @@
           "path": "packs/agent-session-core/agent-session-core-0.2.27.nebpack",
           "sha256": "5a3e62600c9cafa73b251e833926b8c44b85e0c65fde20a57be08b5f05bc8ac5",
           "size": 143453,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.28",
+          "path": "packs/agent-session-core/agent-session-core-0.2.28.nebpack",
+          "sha256": "7a7f41e3925372894a1b626334bbb0cad62da2b27d938807d462c67ac50a7ca8",
+          "size": 143848,
           "minEngine": "5.49.0",
           "engineIds": [
             "content_trigger",
@@ -1251,7 +1264,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.31",
+      "latest": "0.3.32",
       "versions": [
         {
           "version": "0.1.0",
@@ -1506,6 +1519,19 @@
           "engineIds": [
             "command_scope",
             "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.32",
+          "path": "packs/git-workflow/git-workflow-0.3.32.nebpack",
+          "sha256": "bd35398ab7a310483b3ca4819c021a26c774c302738fa8d725aef4318165d154",
+          "size": 93948,
+          "minEngine": "5.53.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "prerequisite_scope",
             "train_integrator_skip"
           ]
         }
