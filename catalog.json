@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:30:20Z",
+  "generatedAt": "2026-12-07T08:22:21Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2422,7 +2422,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.12",
+      "latest": "0.2.13",
       "versions": [
         {
           "version": "0.1.0",
@@ -2518,6 +2518,19 @@
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope",
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.13",
+          "path": "packs/secrets-management/secrets-management-0.2.13.nebpack",
+          "sha256": "581c9f25050b4ff9ebb4d2bfce4b1841c765e405809014e171970775c0c617a0",
+          "size": 61229,
+          "minEngine": "5.54.0",
+          "engineIds": [
+            "command_scope",
+            "credential_stdout",
             "list_skip",
             "response_skip_match_if"
           ]
