@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:22:21Z",
+  "generatedAt": "2026-12-09T10:31:13Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2189,7 +2189,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.4.3",
+      "latest": "1.5.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -2285,6 +2285,17 @@
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope"
+          ]
+        },
+        {
+          "version": "1.5.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.5.0.nebpack",
+          "sha256": "05febce5710202ca51209bc763d19f9157bb28d30edba2084d890332e15bdd43",
+          "size": 77957,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path"
           ]
         }
       ]
@@ -2422,7 +2433,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.13",
+      "latest": "0.2.14",
       "versions": [
         {
           "version": "0.1.0",
@@ -2530,6 +2541,20 @@
           "minEngine": "5.54.0",
           "engineIds": [
             "command_scope",
+            "credential_stdout",
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.14",
+          "path": "packs/secrets-management/secrets-management-0.2.14.nebpack",
+          "sha256": "8ede8d84337bca39303c723f5446d5652616f44abc43648069f4855698e6a4e8",
+          "size": 63073,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
             "credential_stdout",
             "list_skip",
             "response_skip_match_if"
