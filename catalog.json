@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T10:49:00Z",
+  "generatedAt": "2026-12-11T14:33:51Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -64,7 +64,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.28",
+      "latest": "0.2.29",
       "versions": [
         {
           "version": "0.1.0",
@@ -279,6 +279,19 @@
           "path": "packs/agent-session-core/agent-session-core-0.2.28.nebpack",
           "sha256": "7a7f41e3925372894a1b626334bbb0cad62da2b27d938807d462c67ac50a7ca8",
           "size": 143848,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.29",
+          "path": "packs/agent-session-core/agent-session-core-0.2.29.nebpack",
+          "sha256": "c4379863e1cc00edf0763b9b3c66145f87da1e834f8a366ea65620151b500706",
+          "size": 143885,
           "minEngine": "5.49.0",
           "engineIds": [
             "content_trigger",
@@ -790,7 +803,7 @@
       "sku": "cluster-networking",
       "description": "Cluster networking guardrails: TLS, policies, and mesh/DNS.",
       "availability": "free",
-      "latest": "0.2.3",
+      "latest": "0.2.4",
       "versions": [
         {
           "version": "0.1.0",
@@ -821,6 +834,12 @@
           "path": "packs/cluster-networking/cluster-networking-0.2.3.nebpack",
           "sha256": "22cd13a872874c92ba85854262ddf95ef1aacd8b53052a32a88a1d85d76f335a",
           "size": 13721
+        },
+        {
+          "version": "0.2.4",
+          "path": "packs/cluster-networking/cluster-networking-0.2.4.nebpack",
+          "sha256": "3e1e101c90f022579cc6e0a71ecb5f646043a348cc0eb95d4062dec417898139",
+          "size": 13732
         }
       ]
     },
@@ -1033,7 +1052,7 @@
       "sku": "data-protection",
       "description": "Data protection: PII handling, encryption at rest, and retention.",
       "availability": "paid-base",
-      "latest": "0.2.9",
+      "latest": "0.2.10",
       "versions": [
         {
           "version": "0.1.0",
@@ -1100,6 +1119,12 @@
           "path": "packs/data-protection/data-protection-0.2.9.nebpack",
           "sha256": "ffd2a0956f038e136a8fecefcb741959fd3c6e9e2cc20cfee6e535442a6648ae",
           "size": 29584
+        },
+        {
+          "version": "0.2.10",
+          "path": "packs/data-protection/data-protection-0.2.10.nebpack",
+          "sha256": "14473ee5678c218b2e36fd2979cb50fafc4c3fd46bf6725978349ceb19c83048",
+          "size": 29581
         }
       ]
     },
@@ -1108,7 +1133,7 @@
       "sku": "docs-hygiene",
       "description": "Documentation hygiene: ADR, changelog, API-doc, and general doc guards.",
       "availability": "free",
-      "latest": "0.2.6",
+      "latest": "0.2.7",
       "versions": [
         {
           "version": "0.1.0",
@@ -1157,6 +1182,12 @@
           "path": "packs/docs-hygiene/docs-hygiene-0.2.6.nebpack",
           "sha256": "4129034151929661ed5bb5cb547f92887dda2f66a4182f86aaf3096c44431ef2",
           "size": 14952
+        },
+        {
+          "version": "0.2.7",
+          "path": "packs/docs-hygiene/docs-hygiene-0.2.7.nebpack",
+          "sha256": "0e44e7fad73fc64096f997764df6c8d84a8058a175b8e4c2b2e0419c46fc0a0b",
+          "size": 14967
         }
       ]
     },
@@ -1264,7 +1295,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.32",
+      "latest": "0.3.33",
       "versions": [
         {
           "version": "0.1.0",
@@ -1534,6 +1565,19 @@
             "prerequisite_scope",
             "train_integrator_skip"
           ]
+        },
+        {
+          "version": "0.3.33",
+          "path": "packs/git-workflow/git-workflow-0.3.33.nebpack",
+          "sha256": "7d2af1160121a8271ca8d7dfb8cc5f9e59ef286a796c0d5d859b09102b860f98",
+          "size": 94942,
+          "minEngine": "5.53.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "prerequisite_scope",
+            "train_integrator_skip"
+          ]
         }
       ]
     },
@@ -1761,7 +1805,7 @@
       "sku": "kubernetes-platform",
       "description": "Kubernetes platform guardrails: RBAC, pod-security, resource, namespace, and admission safety.",
       "availability": "free",
-      "latest": "0.2.9",
+      "latest": "0.2.10",
       "versions": [
         {
           "version": "0.1.0",
@@ -1832,6 +1876,16 @@
           "path": "packs/kubernetes-platform/kubernetes-platform-0.2.9.nebpack",
           "sha256": "7657427b8ad6e4d01bf5415a378722ba84cb6c8a93eee56ae87931c52764402e",
           "size": 60289,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
+        },
+        {
+          "version": "0.2.10",
+          "path": "packs/kubernetes-platform/kubernetes-platform-0.2.10.nebpack",
+          "sha256": "f8469a43fdb1b684a723e21b960cd3065faf6fd95676af727c96c468bce2b8dd",
+          "size": 60366,
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope"
@@ -2132,7 +2186,7 @@
       "sku": "lang-typescript",
       "description": "TypeScript language guardrails: type-safety, security, dependencies, and React.",
       "availability": "paid-addon",
-      "latest": "0.2.6",
+      "latest": "0.2.7",
       "versions": [
         {
           "version": "0.1.0",
@@ -2181,6 +2235,12 @@
           "path": "packs/lang-typescript/lang-typescript-0.2.6.nebpack",
           "sha256": "ce14af92a95cfc19a9a754fa1c96d080f71c73991658d0b31c6703d46e3b85cb",
           "size": 15889
+        },
+        {
+          "version": "0.2.7",
+          "path": "packs/lang-typescript/lang-typescript-0.2.7.nebpack",
+          "sha256": "6a73892255a1d42580f3ea67a485b007af6de2911224d5331669477d9a3b707e",
+          "size": 15904
         }
       ]
     },
@@ -2189,7 +2249,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.5.1",
+      "latest": "1.6.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -2307,6 +2367,18 @@
           "engineIds": [
             "command_scope",
             "compliant_path"
+          ]
+        },
+        {
+          "version": "1.6.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.6.0.nebpack",
+          "sha256": "4feca181ff3b2f67b6617e181d6d5f987208148fb56eac3e2e347ff1b7221d55",
+          "size": 86916,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection"
           ]
         }
       ]
@@ -2578,7 +2650,7 @@
       "sku": "security-appsec",
       "description": "Application security: injection, authentication, authorization, network-security, and cryptography.",
       "availability": "paid-base",
-      "latest": "0.2.9",
+      "latest": "0.2.10",
       "versions": [
         {
           "version": "0.1.0",
@@ -2650,6 +2722,16 @@
           "engineIds": [
             "command_scope"
           ]
+        },
+        {
+          "version": "0.2.10",
+          "path": "packs/security-appsec/security-appsec-0.2.10.nebpack",
+          "sha256": "8b3f5c64f7a91351d17eed8820f2c96e45351aa8a3692c62c90b5a6a72b733a8",
+          "size": 73332,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
         }
       ]
     },
@@ -2658,7 +2740,7 @@
       "sku": "supply-chain",
       "description": "Supply-chain security: dependency, audit, and package safety.",
       "availability": "paid-base",
-      "latest": "0.2.8",
+      "latest": "0.2.9",
       "versions": [
         {
           "version": "0.1.0",
@@ -2724,6 +2806,16 @@
           "path": "packs/supply-chain/supply-chain-0.2.8.nebpack",
           "sha256": "ed8441efbbdf209716566afd57d0a6112af8d4ab67bf998e073d83879f2e0418",
           "size": 26903,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
+        },
+        {
+          "version": "0.2.9",
+          "path": "packs/supply-chain/supply-chain-0.2.9.nebpack",
+          "sha256": "fd54c91da18b72b1a3c4f2634500c32b128fe1e4810f084b303bf80ef97b9510",
+          "size": 26922,
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope"
