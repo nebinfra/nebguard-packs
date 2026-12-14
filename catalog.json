@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T14:33:51Z",
+  "generatedAt": "2026-12-14T23:42:50Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -307,7 +307,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.28",
+      "latest": "0.2.29",
       "versions": [
         {
           "version": "0.1.0",
@@ -545,6 +545,21 @@
           "engineIds": [
             "agent_launch_prompt",
             "command_scope",
+            "content_trigger",
+            "input_gate",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.29",
+          "path": "packs/ai-governance/ai-governance-0.2.29.nebpack",
+          "sha256": "207dc48700da2e9778765d6e335cd4be19eeff26fdb0f5781cf6efa8bc9f4b2b",
+          "size": 104640,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "command_scope",
+            "compliant_path",
             "content_trigger",
             "input_gate",
             "train_integrator_skip"
@@ -1295,7 +1310,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.33",
+      "latest": "0.3.34",
       "versions": [
         {
           "version": "0.1.0",
@@ -1571,6 +1586,19 @@
           "path": "packs/git-workflow/git-workflow-0.3.33.nebpack",
           "sha256": "7d2af1160121a8271ca8d7dfb8cc5f9e59ef286a796c0d5d859b09102b860f98",
           "size": 94942,
+          "minEngine": "5.53.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "prerequisite_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.34",
+          "path": "packs/git-workflow/git-workflow-0.3.34.nebpack",
+          "sha256": "e62872256294cbab08b27b8502900865a0511f6efe0984bc532043c428fc1e3b",
+          "size": 98739,
           "minEngine": "5.53.0",
           "engineIds": [
             "command_scope",
@@ -2451,7 +2479,7 @@
       "sku": "runtime-protection",
       "description": "Runtime protection: agent-context guards against local configuration and credential introspection, environment and process disclosure, credential exfiltration, and high-risk fetched commands.",
       "availability": "paid-base",
-      "latest": "0.2.7",
+      "latest": "0.2.8",
       "versions": [
         {
           "version": "0.2.0",
@@ -2508,6 +2536,16 @@
           "path": "packs/runtime-protection/runtime-protection-0.2.7.nebpack",
           "sha256": "b7cb4dec37413f174713cd55329680af03500814cc97f921a60462c1c7e95c45",
           "size": 20910
+        },
+        {
+          "version": "0.2.8",
+          "path": "packs/runtime-protection/runtime-protection-0.2.8.nebpack",
+          "sha256": "2044555603fdf04265d79bfffd48524eb7413b85c010a42699b9106a98e73764",
+          "size": 22023,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "compliant_path"
+          ]
         }
       ]
     },
