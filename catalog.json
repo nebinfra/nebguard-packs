@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:35:24Z",
+  "generatedAt": "2026-12-15T08:06:48Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1384,7 +1384,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.35",
+      "latest": "0.3.36",
       "versions": [
         {
           "version": "0.1.0",
@@ -1686,6 +1686,19 @@
           "path": "packs/git-workflow/git-workflow-0.3.35.nebpack",
           "sha256": "6beb90978bf7a2573e790bedd6add437695fdb140e5cb48ff838f0a6fbe7dae2",
           "size": 104702,
+          "minEngine": "5.53.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "prerequisite_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.36",
+          "path": "packs/git-workflow/git-workflow-0.3.36.nebpack",
+          "sha256": "5a0e45fb32e21271c90a549f49df5b623dc1f1b0c4343431ea64ab1bde077e7d",
+          "size": 104917,
           "minEngine": "5.53.0",
           "engineIds": [
             "command_scope",
@@ -3024,7 +3037,7 @@
       "sku": "testing-discipline",
       "description": "Testing discipline: test design, mocking, and reliability.",
       "availability": "paid-addon",
-      "latest": "0.2.5",
+      "latest": "0.2.6",
       "versions": [
         {
           "version": "0.1.0",
@@ -3067,6 +3080,18 @@
           "path": "packs/testing-discipline/testing-discipline-0.2.5.nebpack",
           "sha256": "6c1031cf4af98dbb495a1a5adb4ad924054a94851b55091a604a3c3b926840c4",
           "size": 14580
+        },
+        {
+          "version": "0.2.6",
+          "path": "packs/testing-discipline/testing-discipline-0.2.6.nebpack",
+          "sha256": "7080e48f844e9166b378b9a14dc4c1902b1fa60d4f946e2fda7e737a960f692d",
+          "size": 18589,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "blueprints",
+            "command_scope",
+            "tasks"
+          ]
         }
       ]
     }
