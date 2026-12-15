@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T08:06:48Z",
+  "generatedAt": "2026-12-15T09:03:04Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -64,7 +64,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.30",
+      "latest": "0.2.31",
       "versions": [
         {
           "version": "0.1.0",
@@ -312,6 +312,19 @@
             "list_skip",
             "repository_worktree"
           ]
+        },
+        {
+          "version": "0.2.31",
+          "path": "packs/agent-session-core/agent-session-core-0.2.31.nebpack",
+          "sha256": "95044b51070dbb42fea83b100e1c9191374a951d9676b9eb26b9fcab6f264120",
+          "size": 157802,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
         }
       ]
     },
@@ -320,7 +333,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.30",
+      "latest": "0.2.31",
       "versions": [
         {
           "version": "0.1.0",
@@ -590,6 +603,25 @@
             "compliant_path",
             "content_trigger",
             "input_gate",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.31",
+          "path": "packs/ai-governance/ai-governance-0.2.31.nebpack",
+          "sha256": "b59a91df00c202ff4f3351ee2c2917b204f2d99e4ac2e14bf5ed006acbd360c7",
+          "size": 114286,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_scope",
             "train_integrator_skip"
           ]
         }
@@ -2405,7 +2437,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.6.1",
+      "latest": "1.7.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -2547,6 +2579,20 @@
             "command_scope",
             "compliant_path",
             "merge_train_protection"
+          ]
+        },
+        {
+          "version": "1.7.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.7.0.nebpack",
+          "sha256": "32ab7c0ecfb46653232b55959c5e1db53675042235e2462cd2e27e710110220e",
+          "size": 91246,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection",
+            "rate_limiter_scope"
           ]
         }
       ]
