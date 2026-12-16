@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T05:59:41Z",
+  "generatedAt": "2026-12-16T09:27:01Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -346,7 +346,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.34",
+      "latest": "0.2.35",
       "versions": [
         {
           "version": "0.1.0",
@@ -681,6 +681,25 @@
           "path": "packs/ai-governance/ai-governance-0.2.34.nebpack",
           "sha256": "cd64ae2c6c7b8a44c9e20db513a6ffce18360d2878b215b1c6cac8f833f5542d",
           "size": 114911,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.35",
+          "path": "packs/ai-governance/ai-governance-0.2.35.nebpack",
+          "sha256": "c47b693fb074b5982cbf4fa9ee9bed2fa5b7a9b4abeffb2a5a75336dba4bda79",
+          "size": 114892,
           "minEngine": "5.61.0",
           "engineIds": [
             "agent_launch_prompt",
@@ -2519,7 +2538,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.7.0",
+      "latest": "1.8.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -2668,6 +2687,20 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.7.0.nebpack",
           "sha256": "32ab7c0ecfb46653232b55959c5e1db53675042235e2462cd2e27e710110220e",
           "size": 91246,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection",
+            "rate_limiter_scope"
+          ]
+        },
+        {
+          "version": "1.8.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.8.0.nebpack",
+          "sha256": "80ac323ac9db829c7e6ca3d31a2a25897ceb24f79c21911921ebdd5ae4298cd1",
+          "size": 91238,
           "minEngine": "5.61.0",
           "engineIds": [
             "call_budget",
