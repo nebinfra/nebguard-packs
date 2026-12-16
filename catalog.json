@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T09:27:01Z",
+  "generatedAt": "2026-12-16T19:30:56Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -346,7 +346,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.35",
+      "latest": "0.2.36",
       "versions": [
         {
           "version": "0.1.0",
@@ -700,6 +700,25 @@
           "path": "packs/ai-governance/ai-governance-0.2.35.nebpack",
           "sha256": "c47b693fb074b5982cbf4fa9ee9bed2fa5b7a9b4abeffb2a5a75336dba4bda79",
           "size": 114892,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.36",
+          "path": "packs/ai-governance/ai-governance-0.2.36.nebpack",
+          "sha256": "b44c1b2ee6e8a98e89568c730ad1ff758efc2ffdb8ec147e953a203754be2d09",
+          "size": 115182,
           "minEngine": "5.61.0",
           "engineIds": [
             "agent_launch_prompt",
