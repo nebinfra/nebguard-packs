@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:14:23Z",
+  "generatedAt": "2026-12-16T05:16:16Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -64,7 +64,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.31",
+      "latest": "0.2.32",
       "versions": [
         {
           "version": "0.1.0",
@@ -325,6 +325,19 @@
             "list_skip",
             "repository_worktree"
           ]
+        },
+        {
+          "version": "0.2.32",
+          "path": "packs/agent-session-core/agent-session-core-0.2.32.nebpack",
+          "sha256": "4346e620255fc245deb6d61c0e1c5e8ca0c8ef43a5f92610e6133d9f48ae4520",
+          "size": 142084,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
         }
       ]
     },
@@ -333,7 +346,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.32",
+      "latest": "0.2.33",
       "versions": [
         {
           "version": "0.1.0",
@@ -630,6 +643,25 @@
           "path": "packs/ai-governance/ai-governance-0.2.32.nebpack",
           "sha256": "abb5f8365fac3f5373f5f4c35e2b4c0a48cd5c074487cdfc3cb343f14a80476a",
           "size": 114617,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.33",
+          "path": "packs/ai-governance/ai-governance-0.2.33.nebpack",
+          "sha256": "49b0eed3fd6fb6abab4cdc0f1c8a2599463c138042b7e3a1d47ca788bdb0a15a",
+          "size": 114580,
           "minEngine": "5.61.0",
           "engineIds": [
             "agent_launch_prompt",
@@ -1435,7 +1467,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.36",
+      "latest": "0.3.37",
       "versions": [
         {
           "version": "0.1.0",
@@ -1755,6 +1787,18 @@
             "command_scope",
             "merge_train_protection",
             "prerequisite_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.37",
+          "path": "packs/git-workflow/git-workflow-0.3.37.nebpack",
+          "sha256": "191c20e3768cd732ccefe68b6c8db973430361d340ee4b5c08c64acd18583bc5",
+          "size": 100691,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
             "train_integrator_skip"
           ]
         }
@@ -3102,7 +3146,7 @@
       "sku": "testing-discipline",
       "description": "Testing discipline: test design, mocking, and reliability.",
       "availability": "paid-addon",
-      "latest": "0.2.6",
+      "latest": "0.2.7",
       "versions": [
         {
           "version": "0.1.0",
@@ -3151,6 +3195,18 @@
           "path": "packs/testing-discipline/testing-discipline-0.2.6.nebpack",
           "sha256": "7080e48f844e9166b378b9a14dc4c1902b1fa60d4f946e2fda7e737a960f692d",
           "size": 18589,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "blueprints",
+            "command_scope",
+            "tasks"
+          ]
+        },
+        {
+          "version": "0.2.7",
+          "path": "packs/testing-discipline/testing-discipline-0.2.7.nebpack",
+          "sha256": "38b0168eb7ae7c75c4b98460f240993a496d6b343678ca176dc041ff2c77e8ea",
+          "size": 22526,
           "minEngine": "5.61.0",
           "engineIds": [
             "blueprints",
