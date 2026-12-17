@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T08:21:21Z",
+  "generatedAt": "2026-12-17T09:53:41Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1524,7 +1524,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.38",
+      "latest": "0.3.39",
       "versions": [
         {
           "version": "0.1.0",
@@ -1864,6 +1864,18 @@
           "path": "packs/git-workflow/git-workflow-0.3.38.nebpack",
           "sha256": "dd6de1b9b63a427b9395b25abf32abeaa066cabd7d224939dca767d0984cdca1",
           "size": 106321,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.39",
+          "path": "packs/git-workflow/git-workflow-0.3.39.nebpack",
+          "sha256": "3e53373cd5f809bf892a38136d73738c87f4846ecfe996c2b18fb4bbe68b2010",
+          "size": 106785,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
