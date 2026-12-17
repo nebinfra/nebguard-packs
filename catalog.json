@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T07:53:51Z",
+  "generatedAt": "2026-12-17T08:21:21Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2218,7 +2218,7 @@
       "sku": "lang-go",
       "description": "Go language guardrails: error handling, concurrency, style, build, and testing.",
       "availability": "paid-addon",
-      "latest": "0.2.6",
+      "latest": "0.2.7",
       "versions": [
         {
           "version": "0.1.0",
@@ -2267,6 +2267,12 @@
           "path": "packs/lang-go/lang-go-0.2.6.nebpack",
           "sha256": "39cdeee642b80c8a9813ca6a4e7c272a5b3bf90deca83f885d302926c6ec6667",
           "size": 18794
+        },
+        {
+          "version": "0.2.7",
+          "path": "packs/lang-go/lang-go-0.2.7.nebpack",
+          "sha256": "3fa6f94ab9a5a0c82808bd245a806d1e0b3432d1313288d5d15135fe6c27110a",
+          "size": 20368
         }
       ]
     },
