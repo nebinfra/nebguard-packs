@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:30:56Z",
+  "generatedAt": "2026-12-17T07:53:51Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1524,7 +1524,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.37",
+      "latest": "0.3.38",
       "versions": [
         {
           "version": "0.1.0",
@@ -1852,6 +1852,18 @@
           "path": "packs/git-workflow/git-workflow-0.3.37.nebpack",
           "sha256": "191c20e3768cd732ccefe68b6c8db973430361d340ee4b5c08c64acd18583bc5",
           "size": 100691,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.38",
+          "path": "packs/git-workflow/git-workflow-0.3.38.nebpack",
+          "sha256": "dd6de1b9b63a427b9395b25abf32abeaa066cabd7d224939dca767d0984cdca1",
+          "size": 106321,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
@@ -3217,7 +3229,7 @@
       "sku": "testing-discipline",
       "description": "Testing discipline: test design, mocking, and reliability.",
       "availability": "paid-addon",
-      "latest": "0.2.7",
+      "latest": "0.2.8",
       "versions": [
         {
           "version": "0.1.0",
@@ -3283,6 +3295,16 @@
             "blueprints",
             "command_scope",
             "tasks"
+          ]
+        },
+        {
+          "version": "0.2.8",
+          "path": "packs/testing-discipline/testing-discipline-0.2.8.nebpack",
+          "sha256": "49d65e266b2720473547af16dce329c5faf4416232933d8a5bcef1bc661ca194",
+          "size": 18757,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
           ]
         }
       ]
