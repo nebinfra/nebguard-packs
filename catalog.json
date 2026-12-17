@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T09:53:41Z",
+  "generatedAt": "2026-12-17T10:09:19Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -3247,7 +3247,7 @@
       "sku": "testing-discipline",
       "description": "Testing discipline: test design, mocking, and reliability.",
       "availability": "paid-addon",
-      "latest": "0.2.8",
+      "latest": "0.2.9",
       "versions": [
         {
           "version": "0.1.0",
@@ -3323,6 +3323,17 @@
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope"
+          ]
+        },
+        {
+          "version": "0.2.9",
+          "path": "packs/testing-discipline/testing-discipline-0.2.9.nebpack",
+          "sha256": "8078b0b74778f017d93b655355bd45cbfaa2a1f19ebe16a04ce516261c3ac93c",
+          "size": 19372,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path"
           ]
         }
       ]
