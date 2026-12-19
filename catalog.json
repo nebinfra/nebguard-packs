@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T04:33:25Z",
+  "generatedAt": "2026-12-19T18:27:20Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2587,7 +2587,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.8.1",
+      "latest": "1.9.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -2764,6 +2764,19 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.8.1.nebpack",
           "sha256": "74b97f9711196dd5edc730869b163db9d5ac16cff17009b72b1ee715882802b7",
           "size": 89650,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection",
+            "rate_limiter_scope"
+          ]
+        },
+        {
+          "version": "1.9.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.9.0.nebpack",
+          "sha256": "a750d5b02611642d5f2e9d37aebf25d456de0687b4b52d07e492d667f2b577f0",
+          "size": 92112,
           "minEngine": "5.61.0",
           "engineIds": [
             "command_scope",
@@ -3260,7 +3273,7 @@
       "sku": "testing-discipline",
       "description": "Testing discipline: test design, mocking, and reliability.",
       "availability": "paid-addon",
-      "latest": "0.2.9",
+      "latest": "0.2.10",
       "versions": [
         {
           "version": "0.1.0",
@@ -3343,6 +3356,17 @@
           "path": "packs/testing-discipline/testing-discipline-0.2.9.nebpack",
           "sha256": "8078b0b74778f017d93b655355bd45cbfaa2a1f19ebe16a04ce516261c3ac93c",
           "size": 19372,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path"
+          ]
+        },
+        {
+          "version": "0.2.10",
+          "path": "packs/testing-discipline/testing-discipline-0.2.10.nebpack",
+          "sha256": "2983a16259ec28dcffc5d41afce1fd8cbf2c0d40ef63708ecc193a6a5defec62",
+          "size": 19887,
           "minEngine": "5.55.0",
           "engineIds": [
             "command_scope",
