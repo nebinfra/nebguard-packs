@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T13:56:39Z",
+  "generatedAt": "2026-12-20T15:36:20Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -70,7 +70,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.34",
+      "latest": "0.2.35",
       "versions": [
         {
           "version": "0.1.0",
@@ -363,6 +363,19 @@
           "path": "packs/agent-session-core/agent-session-core-0.2.34.nebpack",
           "sha256": "99122e8a7147b053ec57674e1fe8439ab2e89e352075b06db2033731158e4ce4",
           "size": 143982,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.35",
+          "path": "packs/agent-session-core/agent-session-core-0.2.35.nebpack",
+          "sha256": "b7c93f44df3c2cad669708cd6ab23824d55e97a1cea4bcbafa3bd6bb59c85811",
+          "size": 154045,
           "minEngine": "5.49.0",
           "engineIds": [
             "content_trigger",
