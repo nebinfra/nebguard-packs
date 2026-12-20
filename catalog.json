@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T18:27:20Z",
+  "generatedAt": "2026-12-20T02:58:39Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -64,7 +64,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.32",
+      "latest": "0.2.33",
       "versions": [
         {
           "version": "0.1.0",
@@ -331,6 +331,19 @@
           "path": "packs/agent-session-core/agent-session-core-0.2.32.nebpack",
           "sha256": "4346e620255fc245deb6d61c0e1c5e8ca0c8ef43a5f92610e6133d9f48ae4520",
           "size": 142084,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.33",
+          "path": "packs/agent-session-core/agent-session-core-0.2.33.nebpack",
+          "sha256": "a5e469201575ba263898bec149b5024d0dc6b5306851cfa33000219687e5233d",
+          "size": 143998,
           "minEngine": "5.49.0",
           "engineIds": [
             "content_trigger",
@@ -1524,7 +1537,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.39",
+      "latest": "0.3.40",
       "versions": [
         {
           "version": "0.1.0",
@@ -1882,6 +1895,18 @@
             "merge_train_protection",
             "train_integrator_skip"
           ]
+        },
+        {
+          "version": "0.3.40",
+          "path": "packs/git-workflow/git-workflow-0.3.40.nebpack",
+          "sha256": "88744d12cd812f07a0585fa23871bc2ae489dbcbc74792cd06bf8fb735f6e2ab",
+          "size": 107803,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
         }
       ]
     },
@@ -2230,7 +2255,7 @@
       "sku": "lang-go",
       "description": "Go language guardrails: error handling, concurrency, style, build, and testing.",
       "availability": "paid-addon",
-      "latest": "0.2.7",
+      "latest": "0.2.8",
       "versions": [
         {
           "version": "0.1.0",
@@ -2285,6 +2310,12 @@
           "path": "packs/lang-go/lang-go-0.2.7.nebpack",
           "sha256": "3fa6f94ab9a5a0c82808bd245a806d1e0b3432d1313288d5d15135fe6c27110a",
           "size": 20368
+        },
+        {
+          "version": "0.2.8",
+          "path": "packs/lang-go/lang-go-0.2.8.nebpack",
+          "sha256": "ab85626231e4cfa981e55e35db401dc7b4df9647fbd08948b18659df8d37e254",
+          "size": 20363
         }
       ]
     },
