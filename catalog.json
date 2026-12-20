@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T02:58:39Z",
+  "generatedAt": "2026-12-20T06:58:18Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1537,7 +1537,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.40",
+      "latest": "0.3.41",
       "versions": [
         {
           "version": "0.1.0",
@@ -1901,6 +1901,18 @@
           "path": "packs/git-workflow/git-workflow-0.3.40.nebpack",
           "sha256": "88744d12cd812f07a0585fa23871bc2ae489dbcbc74792cd06bf8fb735f6e2ab",
           "size": 107803,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.41",
+          "path": "packs/git-workflow/git-workflow-0.3.41.nebpack",
+          "sha256": "a0cb7cb40a7b32379c6c998cbd2b4941fb2ebd65272555d869c997eb93d0c49b",
+          "size": 108519,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
@@ -2967,7 +2979,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.15",
+      "latest": "0.2.16",
       "versions": [
         {
           "version": "0.1.0",
@@ -3099,6 +3111,20 @@
           "path": "packs/secrets-management/secrets-management-0.2.15.nebpack",
           "sha256": "f40e688269b0a3798e5661e259bf6b59d369010d7d1780d982ccd92de092e16f",
           "size": 64438,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "credential_stdout",
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.16",
+          "path": "packs/secrets-management/secrets-management-0.2.16.nebpack",
+          "sha256": "a386f6afd6fea19a0503507833d602556b4d375b848f75da53f1db0b29983c24",
+          "size": 65142,
           "minEngine": "5.55.0",
           "engineIds": [
             "command_scope",
