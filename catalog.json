@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T23:21:37Z",
+  "generatedAt": "2026-12-21T01:33:07Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -70,7 +70,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.35",
+      "latest": "0.2.36",
       "versions": [
         {
           "version": "0.1.0",
@@ -383,6 +383,19 @@
             "list_skip",
             "repository_worktree"
           ]
+        },
+        {
+          "version": "0.2.36",
+          "path": "packs/agent-session-core/agent-session-core-0.2.36.nebpack",
+          "sha256": "17c904ba8120c8ff4269dd58e2ea86de17e9087261c0e38c1819f53e7c890635",
+          "size": 154023,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
         }
       ]
     },
@@ -391,7 +404,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.37",
+      "latest": "0.2.38",
       "versions": [
         {
           "version": "0.1.0",
@@ -783,6 +796,25 @@
           "path": "packs/ai-governance/ai-governance-0.2.37.nebpack",
           "sha256": "d6249f32d415048d776ce591f467bd4967901ec0ec526ad3c5f0c350eed74b63",
           "size": 115280,
+          "minEngine": "5.61.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.38",
+          "path": "packs/ai-governance/ai-governance-0.2.38.nebpack",
+          "sha256": "349575348e9a812bd0b671af87c70e4e6aef502f6a9e1279665bcbd54b12f3bd",
+          "size": 115816,
           "minEngine": "5.61.0",
           "engineIds": [
             "agent_launch_prompt",
@@ -2008,7 +2040,7 @@
       "sku": "gitops-argocd",
       "description": "GitOps and ArgoCD delivery safety: declarative enforcement and sync-lifecycle guards.",
       "availability": "free",
-      "latest": "0.2.15",
+      "latest": "0.2.16",
       "versions": [
         {
           "version": "0.1.0",
@@ -2140,6 +2172,17 @@
           "path": "packs/gitops-argocd/gitops-argocd-0.2.15.nebpack",
           "sha256": "d8e71beccf2fa43e3031473ec98bc0842494d8e5cb9daf4102dbc510c6894879",
           "size": 36781,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.16",
+          "path": "packs/gitops-argocd/gitops-argocd-0.2.16.nebpack",
+          "sha256": "735d355ca38f6d7b920f82b817bf04b75d4cf354457f77c41ed4d84972c088ea",
+          "size": 36717,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
@@ -2758,7 +2801,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.11.0",
+      "latest": "1.11.1",
       "versions": [
         {
           "version": "1.1.4",
@@ -2982,6 +3025,20 @@
             "rate_limiter_scope",
             "workflows"
           ]
+        },
+        {
+          "version": "1.11.1",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.11.1.nebpack",
+          "sha256": "852360e2894317601dc8aa0d6609e6c760d071775ac9cd54edf451851e0aecc9",
+          "size": 96966,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
         }
       ]
     },
@@ -3059,7 +3116,7 @@
       "sku": "runtime-protection",
       "description": "Runtime protection: agent-context guards against local configuration and credential introspection, environment and process disclosure, credential exfiltration, and high-risk fetched commands.",
       "availability": "paid-base",
-      "latest": "0.2.9",
+      "latest": "0.2.10",
       "versions": [
         {
           "version": "0.2.0",
@@ -3132,6 +3189,16 @@
           "path": "packs/runtime-protection/runtime-protection-0.2.9.nebpack",
           "sha256": "beca6e50a3cb64abcd5e0a9746cc0642b58ca0a1700f14cd0445125d5afaf67e",
           "size": 22028,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "compliant_path"
+          ]
+        },
+        {
+          "version": "0.2.10",
+          "path": "packs/runtime-protection/runtime-protection-0.2.10.nebpack",
+          "sha256": "dbe8c3f413e3f0a489546e887e6b35d55db5544a653f3f944ec44e09015f2865",
+          "size": 21931,
           "minEngine": "5.55.0",
           "engineIds": [
             "compliant_path"
@@ -3407,7 +3474,7 @@
       "sku": "supply-chain",
       "description": "Supply-chain security: dependency, audit, and package safety.",
       "availability": "paid-base",
-      "latest": "0.2.10",
+      "latest": "0.2.11",
       "versions": [
         {
           "version": "0.1.0",
@@ -3497,6 +3564,16 @@
           "engineIds": [
             "command_scope"
           ]
+        },
+        {
+          "version": "0.2.11",
+          "path": "packs/supply-chain/supply-chain-0.2.11.nebpack",
+          "sha256": "d1b7f32ced7dba19ff42861ffc373576f7d19c06a37771bffca585246bbbf2b0",
+          "size": 26898,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
         }
       ]
     },
@@ -3505,7 +3582,7 @@
       "sku": "testing-discipline",
       "description": "Testing discipline: test design, mocking, and reliability.",
       "availability": "paid-addon",
-      "latest": "0.2.11",
+      "latest": "0.2.12",
       "versions": [
         {
           "version": "0.1.0",
@@ -3609,6 +3686,17 @@
           "version": "0.2.11",
           "path": "packs/testing-discipline/testing-discipline-0.2.11.nebpack",
           "sha256": "e3fa6a0402d9b9b8a6c0993a87ef369803ae458c014faa3d2d8c3bfca8ed9a3e",
+          "size": 19901,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path"
+          ]
+        },
+        {
+          "version": "0.2.12",
+          "path": "packs/testing-discipline/testing-discipline-0.2.12.nebpack",
+          "sha256": "45a29769483181ff87b73ae83944deb7d6be8298aedd028342aa3b4cc730c8d0",
           "size": 19901,
           "minEngine": "5.55.0",
           "engineIds": [
