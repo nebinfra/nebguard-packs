@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T01:33:07Z",
+  "generatedAt": "2026-12-21T03:38:35Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1167,7 +1167,7 @@
       "sku": "compliance-frameworks",
       "description": "Compliance frameworks: SOC2, NIST, and logging/audit mappings.",
       "availability": "paid-base",
-      "latest": "0.2.10",
+      "latest": "0.2.11",
       "versions": [
         {
           "version": "0.1.0",
@@ -1240,6 +1240,12 @@
           "path": "packs/compliance-frameworks/compliance-frameworks-0.2.10.nebpack",
           "sha256": "9f1b450a5ea4c9ed536f45e15cf174216f9e78b17753cea75b8c50f2816afd5a",
           "size": 21973
+        },
+        {
+          "version": "0.2.11",
+          "path": "packs/compliance-frameworks/compliance-frameworks-0.2.11.nebpack",
+          "sha256": "028a037e42dc564e3993dc70eb0e06373f802c9ff63aad4981fe1c1405fa4ae8",
+          "size": 22315
         }
       ]
     },
