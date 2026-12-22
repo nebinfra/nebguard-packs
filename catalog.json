@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T01:47:19Z",
+  "generatedAt": "2026-12-22T09:43:13Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -70,7 +70,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.36",
+      "latest": "0.2.37",
       "versions": [
         {
           "version": "0.1.0",
@@ -389,6 +389,19 @@
           "path": "packs/agent-session-core/agent-session-core-0.2.36.nebpack",
           "sha256": "17c904ba8120c8ff4269dd58e2ea86de17e9087261c0e38c1819f53e7c890635",
           "size": 154023,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.37",
+          "path": "packs/agent-session-core/agent-session-core-0.2.37.nebpack",
+          "sha256": "ddf3fb07593a7349bed9374cb6f34ee3ecfafd61f1bdc01c2321dbeefc4c65c6",
+          "size": 154771,
           "minEngine": "5.49.0",
           "engineIds": [
             "content_trigger",
@@ -1656,7 +1669,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.42",
+      "latest": "0.3.43",
       "versions": [
         {
           "version": "0.1.0",
@@ -2044,6 +2057,18 @@
           "path": "packs/git-workflow/git-workflow-0.3.42.nebpack",
           "sha256": "9ac3b75ba9cbb2753b760373fc86f339a7abdadeee75ed3db1d297bc0a3dbc86",
           "size": 108883,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.43",
+          "path": "packs/git-workflow/git-workflow-0.3.43.nebpack",
+          "sha256": "83b203dfafb319cb407e191eda716ea57dc9b33353561aeb9270e39c2130b5fd",
+          "size": 109013,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
@@ -2819,7 +2844,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.11.5",
+      "latest": "1.11.6",
       "versions": [
         {
           "version": "1.1.4",
@@ -3113,6 +3138,20 @@
             "rate_limiter_scope",
             "workflows"
           ]
+        },
+        {
+          "version": "1.11.6",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.11.6.nebpack",
+          "sha256": "c85d106eaaa49ded6e8acd004e4edcb9e5e0a1da64644d07adfb305224b275c4",
+          "size": 117726,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
         }
       ]
     },
@@ -3285,7 +3324,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.16",
+      "latest": "0.2.17",
       "versions": [
         {
           "version": "0.1.0",
@@ -3431,6 +3470,20 @@
           "path": "packs/secrets-management/secrets-management-0.2.16.nebpack",
           "sha256": "a386f6afd6fea19a0503507833d602556b4d375b848f75da53f1db0b29983c24",
           "size": 65142,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "credential_stdout",
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.17",
+          "path": "packs/secrets-management/secrets-management-0.2.17.nebpack",
+          "sha256": "93e0caca95d0d5eb1fa8a834a91c7e4f4d5803614c1490bb81522e02c2c1340a",
+          "size": 65263,
           "minEngine": "5.55.0",
           "engineIds": [
             "command_scope",
