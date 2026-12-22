@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T09:43:13Z",
+  "generatedAt": "2026-12-22T14:19:31Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2844,7 +2844,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.11.6",
+      "latest": "1.11.7",
       "versions": [
         {
           "version": "1.1.4",
@@ -3144,6 +3144,20 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.11.6.nebpack",
           "sha256": "c85d106eaaa49ded6e8acd004e4edcb9e5e0a1da64644d07adfb305224b275c4",
           "size": 117726,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
+        },
+        {
+          "version": "1.11.7",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.11.7.nebpack",
+          "sha256": "3ff569436f6412e828c60cf7aee0c977c6305b55ae7797c2d00572c85d25b57b",
+          "size": 118102,
           "minEngine": "5.65.0",
           "engineIds": [
             "command_scope",
