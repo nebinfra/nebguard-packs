@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T14:19:31Z",
+  "generatedAt": "2026-12-23T07:45:48Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -417,7 +417,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.38",
+      "latest": "0.2.39",
       "versions": [
         {
           "version": "0.1.0",
@@ -838,6 +838,26 @@
             "helper_concurrency",
             "input_gate",
             "list_skip",
+            "rate_limiter_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.39",
+          "path": "packs/ai-governance/ai-governance-0.2.39.nebpack",
+          "sha256": "989f51cba28c8f63b7722fcb305e84a992b31172247f018d06a39b21fa998324",
+          "size": 118174,
+          "minEngine": "5.66.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_compliant_path",
             "rate_limiter_scope",
             "train_integrator_skip"
           ]
@@ -1669,7 +1689,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.43",
+      "latest": "0.3.44",
       "versions": [
         {
           "version": "0.1.0",
@@ -2069,6 +2089,18 @@
           "path": "packs/git-workflow/git-workflow-0.3.43.nebpack",
           "sha256": "83b203dfafb319cb407e191eda716ea57dc9b33353561aeb9270e39c2130b5fd",
           "size": 109013,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.44",
+          "path": "packs/git-workflow/git-workflow-0.3.44.nebpack",
+          "sha256": "22a0dc8e9e489c448e10f91aba00c09207e1ec1406b6ca4cdd63f5710de70194",
+          "size": 109174,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
@@ -2844,7 +2876,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.11.7",
+      "latest": "1.11.8",
       "versions": [
         {
           "version": "1.1.4",
@@ -3158,6 +3190,20 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.11.7.nebpack",
           "sha256": "3ff569436f6412e828c60cf7aee0c977c6305b55ae7797c2d00572c85d25b57b",
           "size": 118102,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
+        },
+        {
+          "version": "1.11.8",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.11.8.nebpack",
+          "sha256": "516704619b5f8b4223498ecf527384f7a63f4af6545d469637bc58de0ac56de6",
+          "size": 122480,
           "minEngine": "5.65.0",
           "engineIds": [
             "command_scope",
