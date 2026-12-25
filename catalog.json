@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T06:02:52Z",
+  "generatedAt": "2026-12-25T06:14:20Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -70,7 +70,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.37",
+      "latest": "0.2.38",
       "versions": [
         {
           "version": "0.1.0",
@@ -402,6 +402,19 @@
           "path": "packs/agent-session-core/agent-session-core-0.2.37.nebpack",
           "sha256": "ddf3fb07593a7349bed9374cb6f34ee3ecfafd61f1bdc01c2321dbeefc4c65c6",
           "size": 154771,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.38",
+          "path": "packs/agent-session-core/agent-session-core-0.2.38.nebpack",
+          "sha256": "2b3e61f4d2bae6c3346290c1afbf7a9104a16a1e4d20360ae956da4f63e563be",
+          "size": 156207,
           "minEngine": "5.49.0",
           "engineIds": [
             "content_trigger",
@@ -869,7 +882,7 @@
       "sku": "aws-cloud",
       "description": "AWS cloud guardrails: IAM, encryption, storage, secrets, and cost.",
       "availability": "free",
-      "latest": "0.2.11",
+      "latest": "0.2.12",
       "versions": [
         {
           "version": "0.1.0",
@@ -948,6 +961,16 @@
           "path": "packs/aws-cloud/aws-cloud-0.2.11.nebpack",
           "sha256": "34b25185f2924b52aa8723b2a2def7e73cde3e83b19265761734b0e2c630cdd4",
           "size": 44616,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope"
+          ]
+        },
+        {
+          "version": "0.2.12",
+          "path": "packs/aws-cloud/aws-cloud-0.2.12.nebpack",
+          "sha256": "818315ec2437805d11758fd6caa896bd2a87016b2a8555784ee39829c227b236",
+          "size": 44663,
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope"
@@ -1689,7 +1712,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.45",
+      "latest": "0.3.46",
       "versions": [
         {
           "version": "0.1.0",
@@ -2113,6 +2136,19 @@
           "path": "packs/git-workflow/git-workflow-0.3.45.nebpack",
           "sha256": "886830c04f43a71c33e03200a33d293b0130442441d0c858b8f9bbd1836686b3",
           "size": 115875,
+          "minEngine": "5.66.0",
+          "engineIds": [
+            "command_scope",
+            "main_freeze",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.46",
+          "path": "packs/git-workflow/git-workflow-0.3.46.nebpack",
+          "sha256": "d090346dc9f325cacf5e2c5ad0de88d9850190fa599f17d5df39e0333f071bbd",
+          "size": 115753,
           "minEngine": "5.66.0",
           "engineIds": [
             "command_scope",
@@ -2889,7 +2925,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.12.0",
+      "latest": "1.12.1",
       "versions": [
         {
           "version": "1.1.4",
@@ -3241,6 +3277,22 @@
             "rate_limiter_scope",
             "workflows"
           ]
+        },
+        {
+          "version": "1.12.1",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.12.1.nebpack",
+          "sha256": "226062f58bb87e4a6542d9333b58a9cc6cea63c3cd046faf02c3417722cb98e7",
+          "size": 129868,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "added_lines",
+            "command_scope",
+            "compliant_path",
+            "list_skip",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
         }
       ]
     },
@@ -3413,7 +3465,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.17",
+      "latest": "0.2.18",
       "versions": [
         {
           "version": "0.1.0",
@@ -3573,6 +3625,20 @@
           "path": "packs/secrets-management/secrets-management-0.2.17.nebpack",
           "sha256": "93e0caca95d0d5eb1fa8a834a91c7e4f4d5803614c1490bb81522e02c2c1340a",
           "size": 65263,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "credential_stdout",
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.18",
+          "path": "packs/secrets-management/secrets-management-0.2.18.nebpack",
+          "sha256": "f9922c7c69edea7ad2f490a2d81a21354ffa99dc2028ed6cc5df17d49a7d7e24",
+          "size": 65334,
           "minEngine": "5.55.0",
           "engineIds": [
             "command_scope",
@@ -3798,7 +3864,7 @@
       "sku": "testing-discipline",
       "description": "Testing discipline: test design, mocking, and reliability.",
       "availability": "paid-addon",
-      "latest": "0.2.12",
+      "latest": "0.2.13",
       "versions": [
         {
           "version": "0.1.0",
@@ -3914,6 +3980,17 @@
           "path": "packs/testing-discipline/testing-discipline-0.2.12.nebpack",
           "sha256": "45a29769483181ff87b73ae83944deb7d6be8298aedd028342aa3b4cc730c8d0",
           "size": 19901,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path"
+          ]
+        },
+        {
+          "version": "0.2.13",
+          "path": "packs/testing-discipline/testing-discipline-0.2.13.nebpack",
+          "sha256": "fae40065267186306ed31cb695912395d69651dddfed9be12651b571a6fb0207",
+          "size": 19842,
           "minEngine": "5.55.0",
           "engineIds": [
             "command_scope",
