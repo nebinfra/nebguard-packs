@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T01:08:08Z",
+  "generatedAt": "2026-12-26T17:06:49Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -469,7 +469,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.40",
+      "latest": "0.2.41",
       "versions": [
         {
           "version": "0.1.0",
@@ -919,6 +919,26 @@
           "path": "packs/ai-governance/ai-governance-0.2.40.nebpack",
           "sha256": "47c90f494e6b40f9b341a17a673fe1f77d4b337a9e7dae6746abaceb93c97e02",
           "size": 118862,
+          "minEngine": "5.66.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_compliant_path",
+            "rate_limiter_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.41",
+          "path": "packs/ai-governance/ai-governance-0.2.41.nebpack",
+          "sha256": "cc3b4e8d3e4d6fd2f90e7d3c75d6618a1bc7200cbbbf0f337e3d2d6a0acecf82",
+          "size": 119055,
           "minEngine": "5.66.0",
           "engineIds": [
             "agent_launch_prompt",
@@ -1829,7 +1849,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.47",
+      "latest": "0.3.48",
       "versions": [
         {
           "version": "0.1.0",
@@ -2279,6 +2299,19 @@
           "path": "packs/git-workflow/git-workflow-0.3.47.nebpack",
           "sha256": "6e14a1a1c478a1adf139701eb3abc147f55df8ef3b79b97d8567e885d2ac29df",
           "size": 117014,
+          "minEngine": "5.66.0",
+          "engineIds": [
+            "command_scope",
+            "main_freeze",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.48",
+          "path": "packs/git-workflow/git-workflow-0.3.48.nebpack",
+          "sha256": "e6227662117e730e3a0ee75b100349be0372fcb42403544e5380b3616469c3f7",
+          "size": 117281,
           "minEngine": "5.66.0",
           "engineIds": [
             "command_scope",
@@ -3088,7 +3121,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.12.4",
+      "latest": "1.12.5",
       "versions": [
         {
           "version": "1.1.4",
@@ -3504,6 +3537,22 @@
             "rate_limiter_scope",
             "workflows"
           ]
+        },
+        {
+          "version": "1.12.5",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.12.5.nebpack",
+          "sha256": "8923c47615a2918bdd1a71ab0fb416d72651185fc5fae95c3f23e50dc6251f16",
+          "size": 165816,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "added_lines",
+            "command_scope",
+            "compliant_path",
+            "list_skip",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
         }
       ]
     },
@@ -3682,7 +3731,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.20",
+      "latest": "0.2.21",
       "versions": [
         {
           "version": "0.1.0",
@@ -3884,6 +3933,20 @@
           "path": "packs/secrets-management/secrets-management-0.2.20.nebpack",
           "sha256": "e6fb219b5d95aab249bc3adf5a985c92d2d3c55a494a4515ffa18e7651158f19",
           "size": 77368,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "credential_stdout",
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.21",
+          "path": "packs/secrets-management/secrets-management-0.2.21.nebpack",
+          "sha256": "74717f3139f729ae0eb287411d525a311f4cf502c4c9e3183c27bb51dd579af2",
+          "size": 117359,
           "minEngine": "5.55.0",
           "engineIds": [
             "command_scope",
