@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T21:45:22Z",
+  "generatedAt": "2026-12-26T00:29:43Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1556,7 +1556,7 @@
       "sku": "data-protection",
       "description": "Data protection: PII handling, encryption at rest, and retention.",
       "availability": "paid-base",
-      "latest": "0.2.12",
+      "latest": "0.2.13",
       "versions": [
         {
           "version": "0.1.0",
@@ -1641,6 +1641,12 @@
           "path": "packs/data-protection/data-protection-0.2.12.nebpack",
           "sha256": "22497e82aad338c839577cb6445aa4c28ee1925f500b5e4c8b08918180b19aba",
           "size": 30431
+        },
+        {
+          "version": "0.2.13",
+          "path": "packs/data-protection/data-protection-0.2.13.nebpack",
+          "sha256": "5aafdb6c6384862146a34e7f3150eb9e8915c705818b6a1febb357d16a3a75f6",
+          "size": 32237
         }
       ]
     },
@@ -3082,7 +3088,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.12.2",
+      "latest": "1.12.3",
       "versions": [
         {
           "version": "1.1.4",
@@ -3466,6 +3472,22 @@
             "rate_limiter_scope",
             "workflows"
           ]
+        },
+        {
+          "version": "1.12.3",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.12.3.nebpack",
+          "sha256": "a4f5562e7b2f7bd5d7e88756fdeea96ffe7bd8bb7d2c5d875d0c36a9aee6633a",
+          "size": 147270,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "added_lines",
+            "command_scope",
+            "compliant_path",
+            "list_skip",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
         }
       ]
     },
@@ -3644,7 +3666,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.19",
+      "latest": "0.2.20",
       "versions": [
         {
           "version": "0.1.0",
@@ -3832,6 +3854,20 @@
           "path": "packs/secrets-management/secrets-management-0.2.19.nebpack",
           "sha256": "bb2587abf03694bb84a2cfd5cc12795a2dfeedca988b29639b822c965e373765",
           "size": 74787,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "credential_stdout",
+            "list_skip",
+            "response_skip_match_if"
+          ]
+        },
+        {
+          "version": "0.2.20",
+          "path": "packs/secrets-management/secrets-management-0.2.20.nebpack",
+          "sha256": "e6fb219b5d95aab249bc3adf5a985c92d2d3c55a494a4515ffa18e7651158f19",
+          "size": 77368,
           "minEngine": "5.55.0",
           "engineIds": [
             "command_scope",
