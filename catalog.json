@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T17:06:49Z",
+  "generatedAt": "2026-12-27T02:16:25Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -1849,7 +1849,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.48",
+      "latest": "0.3.49",
       "versions": [
         {
           "version": "0.1.0",
@@ -2312,6 +2312,19 @@
           "path": "packs/git-workflow/git-workflow-0.3.48.nebpack",
           "sha256": "e6227662117e730e3a0ee75b100349be0372fcb42403544e5380b3616469c3f7",
           "size": 117281,
+          "minEngine": "5.66.0",
+          "engineIds": [
+            "command_scope",
+            "main_freeze",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.3.49",
+          "path": "packs/git-workflow/git-workflow-0.3.49.nebpack",
+          "sha256": "c22d6a4fd3870715d05927dfc6558520459ff0a2f324e2f74bd5d504f1f8c1cd",
+          "size": 117539,
           "minEngine": "5.66.0",
           "engineIds": [
             "command_scope",
@@ -3121,7 +3134,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.12.5",
+      "latest": "1.12.6",
       "versions": [
         {
           "version": "1.1.4",
@@ -3543,6 +3556,22 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.12.5.nebpack",
           "sha256": "8923c47615a2918bdd1a71ab0fb416d72651185fc5fae95c3f23e50dc6251f16",
           "size": 165816,
+          "minEngine": "5.65.0",
+          "engineIds": [
+            "added_lines",
+            "command_scope",
+            "compliant_path",
+            "list_skip",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
+        },
+        {
+          "version": "1.12.6",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.12.6.nebpack",
+          "sha256": "385cbf414c7941b60406e40119e734b1205eba95371b42901a445fb578beae6e",
+          "size": 166162,
           "minEngine": "5.65.0",
           "engineIds": [
             "added_lines",
