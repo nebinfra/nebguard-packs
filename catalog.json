@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T02:16:25Z",
+  "generatedAt": "2026-12-28T16:32:42Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -70,7 +70,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.41",
+      "latest": "0.2.42",
       "versions": [
         {
           "version": "0.1.0",
@@ -461,6 +461,19 @@
             "list_skip",
             "repository_worktree"
           ]
+        },
+        {
+          "version": "0.2.42",
+          "path": "packs/agent-session-core/agent-session-core-0.2.42.nebpack",
+          "sha256": "dcf260e3a259c44ec14a8604e87a4e7eb0b0330fb62de5d52f742dceb7319e61",
+          "size": 160546,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
         }
       ]
     },
@@ -469,7 +482,7 @@
       "sku": "ai-governance",
       "description": "AI governance policy: mode enforcement, scope, methodology, session, and transparency for licensed tenants.",
       "availability": "paid-base",
-      "latest": "0.2.41",
+      "latest": "0.2.42",
       "versions": [
         {
           "version": "0.1.0",
@@ -939,6 +952,26 @@
           "path": "packs/ai-governance/ai-governance-0.2.41.nebpack",
           "sha256": "cc3b4e8d3e4d6fd2f90e7d3c75d6618a1bc7200cbbbf0f337e3d2d6a0acecf82",
           "size": 119055,
+          "minEngine": "5.66.0",
+          "engineIds": [
+            "agent_launch_prompt",
+            "call_budget",
+            "command_scope",
+            "compliant_path",
+            "content_trigger",
+            "helper_concurrency",
+            "input_gate",
+            "list_skip",
+            "rate_limiter_compliant_path",
+            "rate_limiter_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.42",
+          "path": "packs/ai-governance/ai-governance-0.2.42.nebpack",
+          "sha256": "a8bb521220dcd70b7fd60a938be8fa5b1d43a5d91fbaf67451fb2ec5724fc6b2",
+          "size": 120897,
           "minEngine": "5.66.0",
           "engineIds": [
             "agent_launch_prompt",
@@ -1849,7 +1882,7 @@
       "sku": "git-workflow",
       "description": "Git workflow safety: commit, branch, monorepo, and destructive-operation guards.",
       "availability": "free",
-      "latest": "0.3.49",
+      "latest": "0.3.50",
       "versions": [
         {
           "version": "0.1.0",
@@ -2332,6 +2365,19 @@
             "merge_train_protection",
             "train_integrator_skip"
           ]
+        },
+        {
+          "version": "0.3.50",
+          "path": "packs/git-workflow/git-workflow-0.3.50.nebpack",
+          "sha256": "3aeabe7b9813694d7675853e7ba07ffe5ff02ca4e5a42fd09572d86d4ba552da",
+          "size": 117524,
+          "minEngine": "5.66.0",
+          "engineIds": [
+            "command_scope",
+            "main_freeze",
+            "merge_train_protection",
+            "train_integrator_skip"
+          ]
         }
       ]
     },
@@ -2340,7 +2386,7 @@
       "sku": "gitops-argocd",
       "description": "GitOps and ArgoCD delivery safety: declarative enforcement and sync-lifecycle guards.",
       "availability": "free",
-      "latest": "0.2.17",
+      "latest": "0.2.18",
       "versions": [
         {
           "version": "0.1.0",
@@ -2494,6 +2540,17 @@
           "path": "packs/gitops-argocd/gitops-argocd-0.2.17.nebpack",
           "sha256": "18fa2fc46237d104aee881be45f9ec269d1a59e0404a2d9c36a25832eb1b90ab",
           "size": 37346,
+          "minEngine": "5.44.0",
+          "engineIds": [
+            "command_scope",
+            "train_integrator_skip"
+          ]
+        },
+        {
+          "version": "0.2.18",
+          "path": "packs/gitops-argocd/gitops-argocd-0.2.18.nebpack",
+          "sha256": "8135d20cf4c29e04f864d41285bc1649b0261a637eb21099735f937cc215ab43",
+          "size": 42091,
           "minEngine": "5.44.0",
           "engineIds": [
             "command_scope",
@@ -3134,7 +3191,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.12.6",
+      "latest": "1.13.0",
       "versions": [
         {
           "version": "1.1.4",
@@ -3582,6 +3639,23 @@
             "rate_limiter_scope",
             "workflows"
           ]
+        },
+        {
+          "version": "1.13.0",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.13.0.nebpack",
+          "sha256": "eb83b91a4f99e831cddb4787e4a8ddb994f33cc5aee0d69abe4f56b07468a89d",
+          "size": 191126,
+          "minEngine": "5.69.0",
+          "engineIds": [
+            "added_lines",
+            "command_scope",
+            "compliant_path",
+            "kept_text",
+            "list_skip",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
         }
       ]
     },
@@ -3760,7 +3834,7 @@
       "sku": "secrets-management",
       "description": "Secrets management: detection, container, architecture, and runtime handling.",
       "availability": "paid-base",
-      "latest": "0.2.21",
+      "latest": "0.2.22",
       "versions": [
         {
           "version": "0.1.0",
@@ -3984,6 +4058,20 @@
             "list_skip",
             "response_skip_match_if"
           ]
+        },
+        {
+          "version": "0.2.22",
+          "path": "packs/secrets-management/secrets-management-0.2.22.nebpack",
+          "sha256": "cb0caa0cb86328310cc5e0b5a1b72f6974d4ca605bfc8cfd8661140e35fe7c48",
+          "size": 117848,
+          "minEngine": "5.55.0",
+          "engineIds": [
+            "command_scope",
+            "compliant_path",
+            "credential_stdout",
+            "list_skip",
+            "response_skip_match_if"
+          ]
         }
       ]
     },
@@ -3992,7 +4080,7 @@
       "sku": "security-appsec",
       "description": "Application security: injection, authentication, authorization, network-security, and cryptography.",
       "availability": "paid-base",
-      "latest": "0.2.11",
+      "latest": "0.2.12",
       "versions": [
         {
           "version": "0.1.0",
@@ -4080,6 +4168,17 @@
           "path": "packs/security-appsec/security-appsec-0.2.11.nebpack",
           "sha256": "dd4043380100adcd42cfeb8a0605e2f34e81c15c6f512ed4c7978da85d39f6d9",
           "size": 76167,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope",
+            "list_skip"
+          ]
+        },
+        {
+          "version": "0.2.12",
+          "path": "packs/security-appsec/security-appsec-0.2.12.nebpack",
+          "sha256": "4b79ae90c347bd717021b88015595fbdc3b7088a444f29b546d55e101a4edf92",
+          "size": 76527,
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope",
