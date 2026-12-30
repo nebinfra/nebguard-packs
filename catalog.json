@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T00:32:24Z",
+  "generatedAt": "2026-12-30T04:14:28Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -70,7 +70,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.42",
+      "latest": "0.2.43",
       "versions": [
         {
           "version": "0.1.0",
@@ -467,6 +467,19 @@
           "path": "packs/agent-session-core/agent-session-core-0.2.42.nebpack",
           "sha256": "dcf260e3a259c44ec14a8604e87a4e7eb0b0330fb62de5d52f742dceb7319e61",
           "size": 160546,
+          "minEngine": "5.49.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.43",
+          "path": "packs/agent-session-core/agent-session-core-0.2.43.nebpack",
+          "sha256": "1877ba29dafe3e4f8fed915ce0ab799e1b215e640a06b342487bbd1cbfa35d7c",
+          "size": 160407,
           "minEngine": "5.49.0",
           "engineIds": [
             "content_trigger",
@@ -3202,7 +3215,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.13.5",
+      "latest": "1.13.6",
       "versions": [
         {
           "version": "1.1.4",
@@ -3748,6 +3761,26 @@
           "path": "packs/nebinfra-internal/nebinfra-internal-1.13.5.nebpack",
           "sha256": "fd13cebdff47d570b0a63a270ba26e676a536d8c8cb423a50a533573cd90b35d",
           "size": 205220,
+          "minEngine": "5.69.5",
+          "engineIds": [
+            "added_lines",
+            "command_scope",
+            "compliant_path",
+            "kept_text",
+            "kept_text_taken",
+            "kube_context_doubts",
+            "kube_context_written_text",
+            "list_skip",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
+        },
+        {
+          "version": "1.13.6",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.13.6.nebpack",
+          "sha256": "1908c8005377a71f2e762a1f9c80dcf40aa5cb37d40a3164582cc9e3cee6e15d",
+          "size": 206843,
           "minEngine": "5.69.5",
           "engineIds": [
             "added_lines",
