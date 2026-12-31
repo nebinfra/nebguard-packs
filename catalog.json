@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:57:45Z",
+  "generatedAt": "2026-12-31T09:53:52Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -2717,7 +2717,7 @@
       "sku": "kubernetes-platform",
       "description": "Kubernetes platform guardrails: RBAC, pod-security, resource, namespace, and admission safety.",
       "availability": "free",
-      "latest": "0.2.11",
+      "latest": "0.2.12",
       "versions": [
         {
           "version": "0.1.0",
@@ -2808,6 +2808,17 @@
           "path": "packs/kubernetes-platform/kubernetes-platform-0.2.11.nebpack",
           "sha256": "919fa81a8f055811676868eb96fc3ecdf9794c65ba0c7cf04c3711a5184b7034",
           "size": 62385,
+          "minEngine": "5.40.0",
+          "engineIds": [
+            "command_scope",
+            "list_skip"
+          ]
+        },
+        {
+          "version": "0.2.12",
+          "path": "packs/kubernetes-platform/kubernetes-platform-0.2.12.nebpack",
+          "sha256": "5c92b78dd91a79184ffc29b60d2330d5088d3bb9328ab312c250ba7d373adeae",
+          "size": 66148,
           "minEngine": "5.40.0",
           "engineIds": [
             "command_scope",
