@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:04:55Z",
+  "generatedAt": "2026-12-31T06:57:45Z",
   "packs": [
     {
       "id": "adherence-core",
@@ -70,7 +70,7 @@
       "sku": "agent-session-core",
       "description": "Agent-session governance: the autonomy, stop, compaction, evidence, and lifecycle safety-nets for autonomous AI agents.",
       "availability": "free",
-      "latest": "0.2.43",
+      "latest": "0.2.44",
       "versions": [
         {
           "version": "0.1.0",
@@ -484,6 +484,21 @@
           "engineIds": [
             "content_trigger",
             "held_by",
+            "list_skip",
+            "repository_worktree"
+          ]
+        },
+        {
+          "version": "0.2.44",
+          "path": "packs/agent-session-core/agent-session-core-0.2.44.nebpack",
+          "sha256": "e9c82511b7052b91c6a1579e1736a4191553ee87e1f48ad7b1554f870400c7c9",
+          "size": 181295,
+          "minEngine": "5.70.0",
+          "engineIds": [
+            "content_trigger",
+            "held_by",
+            "kept_text",
+            "kept_text_taken",
             "list_skip",
             "repository_worktree"
           ]
@@ -3215,7 +3230,7 @@
       "sku": "nebinfra-internal",
       "description": "Nebinfra-internal guardrails: house policies, first-party component contracts, and white-label enforcement. Loads only under the platform-owner license.",
       "availability": "paid-addon",
-      "latest": "1.13.9",
+      "latest": "1.13.10",
       "versions": [
         {
           "version": "1.1.4",
@@ -3848,6 +3863,24 @@
             "compliant_path",
             "kept_text",
             "kept_text_taken",
+            "kube_context_doubts",
+            "kube_context_written_text",
+            "list_skip",
+            "merge_train_protection",
+            "rate_limiter_scope",
+            "workflows"
+          ]
+        },
+        {
+          "version": "1.13.10",
+          "path": "packs/nebinfra-internal/nebinfra-internal-1.13.10.nebpack",
+          "sha256": "208852bb7e86f1e6d4a52b64c9d5e080ba129aff7001db81f0b5780515de3332",
+          "size": 181597,
+          "minEngine": "5.69.4",
+          "engineIds": [
+            "added_lines",
+            "command_scope",
+            "compliant_path",
             "kube_context_doubts",
             "kube_context_written_text",
             "list_skip",
